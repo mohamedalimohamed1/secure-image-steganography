@@ -1,0 +1,4 @@
+﻿pycryptodome
+Pillow
+customtkinter
+numpy

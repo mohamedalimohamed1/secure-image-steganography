@@ -1,0 +1,75 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Generated crypto/stego outputs
+output/
+outputs/
+results/
+encrypted/
+decrypted/
+keys/
+*.enc
+*.encrypted
+*.decrypted
+*.cipher
+*.stego.*
+
+# Private/public key files
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.pub
+private_key*
+public_key*
+
+# User media and documents
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.pdf
+*.docx
+*.pptx
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
